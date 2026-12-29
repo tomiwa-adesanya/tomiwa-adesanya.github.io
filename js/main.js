@@ -226,7 +226,12 @@
          </div>`
       : fb
         ? `<div class="dl" data-release="${esc(p.id)}">${renderDownloads(p, fb)}</div>`
-        : "";
+        : p.links.site
+          ? `<div class="private-art">
+           <div>${ICON.download}<p>Available now for ${esc(p.platforms.join(" and "))}. Get it from its own website.</p></div>
+           <a class="btn btn--primary" href="${esc(p.links.site)}">${ICON.arrow}Get ${esc(p.name)}</a>
+         </div>`
+          : "";
     const media = renderMedia(p);
 
     return `

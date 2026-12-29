@@ -115,7 +115,6 @@ window.PROJECTS = [
   {
     id: "falconmailer",
     name: "FalconMailer",
-    private: true,
     icon: null,
     tagline: "Personalised email campaigns, sent from your own inbox.",
     summary:
@@ -127,10 +126,10 @@ window.PROJECTS = [
       ["Campaigns in one place", "Contact lists, messages and sends organised together from first draft to final batch."],
     ],
     stack: [],
-    platforms: [],
-    links: { demo: "mailto:hello@tomiwaadesanya.tech?subject=FalconMailer%20demo%20request" },
+    platforms: ["Windows", "Linux"],
+    links: { site: "https://falconmailer.app" },
     media: [
-      { type: "youtube", id: "tdB14PMZmAs", poster: "assets/projects/falconmailer/film-poster.webp", label: "Film" },
+      { type: "youtube", id: "yYI1h63-cOg", poster: "assets/projects/falconmailer/film-poster-v2.webp", label: "Film" },
     ],
     release: null,
   },
